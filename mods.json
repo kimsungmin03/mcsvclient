@@ -78,12 +78,6 @@
         "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/Hunt-1.1.0-forge.jar"
     },
     {
-        "FileName":  "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
-        "Size":  532063,
-        "Hash":  "9eacd407b7dea636d375dc47335d92f616484ea2",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar"
-    },
-    {
         "FileName":  "jei-1.20.1-forge-15.20.0.134.jar",
         "Size":  1412399,
         "Hash":  "1150671952108303b4b02d2b09f42877fe14b138",
@@ -166,12 +160,6 @@
         "Size":  3114590,
         "Hash":  "231fb325368c0660954f47bfb03493f5246fa4d1",
         "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/spark-1.10.53-forge.jar"
-    },
-    {
-        "FileName":  "supplementaries-1.20-2.5.15.jar",
-        "Size":  14494474,
-        "Hash":  "9575fb1fec7916bc081239b77ff07505194736f5",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/supplementaries-1.20-2.5.15.jar"
     },
     {
         "FileName":  "supplementaries-1.20-2.5.23.jar",
