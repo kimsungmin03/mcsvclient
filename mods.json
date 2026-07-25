@@ -60,6 +60,12 @@
         "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/fightorflight-forge-0.6.2.jar"
     },
     {
+        "FileName":  "GooeyLibs-Forge-3.0.0+1.20.1.jar",
+        "Size":  108846,
+        "Hash":  "efd8845e3ae41071291370350acbe38dbcad41eb",
+        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/GooeyLibs-Forge-3.0.0+1.20.1.jar"
+    },
+    {
         "FileName":  "Gts-2.3.1-forge.jar",
         "Size":  179250,
         "Hash":  "86341aa4e88a7b69666d12254a6d3f90eb27db75",
