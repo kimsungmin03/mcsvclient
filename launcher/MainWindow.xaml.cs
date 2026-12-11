@@ -158,11 +158,26 @@ public partial class MainWindow : Window
                     {
                         MainProgressBar.Value = (double)args.ProgressedTasks / args.TotalTasks * 100.0;
                     }
-                    StatusText.Text = $"마인크래프트 파일 확인 중: {args.Name} ({args.ProgressedTasks}/{args.TotalTasks})";
+                    StatusText.Text = $"마인크래프트 파일 설치 중: {args.Name} ({args.ProgressedTasks}/{args.TotalTasks})";
                 });
             };
 
-            // 3. Ensure Forge 1.20.1-47.3.22 is installed
+            launcher.ByteProgressChanged += (_, args) =>
+            {
+                Dispatcher.Invoke(() =>
+                {
+                    if (args.TotalBytes > 0)
+                    {
+                        MainProgressBar.Value = (double)args.ProgressedBytes / args.TotalBytes * 100.0;
+                    }
+                });
+            };
+
+            // 3. Ensure vanilla 1.20.1 + Mojang Java 17 runtime are installed first
+            SetStatus($"마인크래프트 {LauncherConfig.MinecraftVersion} 및 Java 런타임 확인/설치 중...");
+            await launcher.InstallAsync(LauncherConfig.MinecraftVersion);
+
+            // 4. Ensure Forge 1.20.1-47.3.22 is installed
             SetStatus($"Forge {LauncherConfig.MinecraftVersion}-{LauncherConfig.ForgeVersion} 설치 상태 확인 중...");
             var forgeInstaller = new ForgeInstaller(launcher);
             var versionName = await forgeInstaller.Install(
@@ -181,10 +196,8 @@ public partial class MainWindow : Window
                     SkipIfAlreadyInstalled = true
                 });
 
-            // 4. Build and start Minecraft process
-            SetStatus("마인크래프트를 실행하는 중...");
-            MainProgressBar.Value = 100;
-
+            // 5. Install Forge libraries/assets and build process
+            SetStatus("Forge 실행 파일 검증 및 마인크래프트 실행 준비 중...");
             var launchOption = new MLaunchOption
             {
                 MaximumRamMb = _config.RamGb * 1024,
@@ -193,8 +206,47 @@ public partial class MainWindow : Window
                 ServerIp = _config.AutoConnectServer ? _config.SelectedServerHost : null
             };
 
-            var process = await launcher.BuildProcessAsync(versionName, launchOption);
+            var process = await launcher.InstallAndBuildProcessAsync(versionName, launchOption);
+            process.StartInfo.UseShellExecute = false;
+            process.StartInfo.RedirectStandardOutput = true;
+            process.StartInfo.RedirectStandardError = true;
+            process.StartInfo.CreateNoWindow = true;
+
+            var logPath = Path.Combine(LauncherConfig.GameRootDir, "launcher_debug.log");
+            var logLines = new System.Collections.Concurrent.ConcurrentQueue<string>();
+            void AppendLog(string? line)
+            {
+                if (string.IsNullOrEmpty(line)) return;
+                logLines.Enqueue(line);
+                while (logLines.Count > 30) logLines.TryDequeue(out _);
+                try { File.AppendAllText(logPath, line + Environment.NewLine); } catch { }
+            }
+
+            try { File.WriteAllText(logPath, $"=== Launch {DateTime.Now:yyyy-MM-dd HH:mm:ss} | Version: {versionName} ==={Environment.NewLine}"); } catch { }
+
+            process.OutputDataReceived += (_, args) => AppendLog(args.Data);
+            process.ErrorDataReceived += (_, args) => AppendLog("[ERR] " + args.Data);
+
+            SetStatus("마인크래프트를 실행하는 중...");
+            MainProgressBar.Value = 100;
+
             process.Start();
+            process.BeginOutputReadLine();
+            process.BeginErrorReadLine();
+
+            // Wait briefly to catch immediate launch crashes
+            await Task.Delay(3500);
+            if (process.HasExited && process.ExitCode != 0)
+            {
+                var recent = string.Join(Environment.NewLine, logLines.TakeLast(12));
+                MessageBox.Show(
+                    $"마인크래프트가 실행 직후 종료되었습니다 (종료 코드: {process.ExitCode}).\n\n최근 로그:\n{recent}\n\n전체 로그: {logPath}",
+                    "실행 오류",
+                    MessageBoxButton.OK,
+                    MessageBoxImage.Error);
+                SetStatus($"실행 실패 (종료 코드: {process.ExitCode}). 로그를 확인해 주세요.");
+                return;
+            }
 
             SetStatus($"마인크래프트가 실행되었습니다! (서버: {_config.SelectedServerHost}, RAM: {_config.RamGb}GB)");
         }
