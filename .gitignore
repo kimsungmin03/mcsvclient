@@ -1,0 +1,6 @@
+.env
+bot/.env
+launcher/bin/
+launcher/obj/
+launcher/publish/
+*.pdb

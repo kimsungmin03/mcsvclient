@@ -1,0 +1,36 @@
+# ==========================================
+# 미인증 유저 대기실 통제 스크립트
+# ==========================================
+
+on join:
+    if player does not have permission "server.verified":
+        wait 1.5 seconds
+        send "&6=================================================" to player
+        send "  &e🏰 &l서버 이용을 위해 디스코드 인증이 필요합니다." to player
+        send "  &f디스코드 서버에서 학과 및 닉네임 인증을 완료하면" to player
+        send "  &f즉시 이동 및 플레이가 가능합니다." to player
+        send "&6=================================================" to player
+        execute console command "effect give %player% minecraft:slowness 99999 255 true"
+        execute console command "effect give %player% minecraft:jump_boost 99999 250 true"
+
+on break:
+    if player does not have permission "server.verified":
+        cancel event
+
+on place:
+    if player does not have permission "server.verified":
+        cancel event
+
+on drop:
+    if player does not have permission "server.verified":
+        cancel event
+
+on chat:
+    if player does not have permission "server.verified":
+        cancel event
+        send "&c⚠ 디스코드 인증 전에는 채팅을 사용할 수 없습니다." to player
+
+on command:
+    if player does not have permission "server.verified":
+        cancel event
+        send "&c⚠ 디스코드 인증 완료 후에 명령어를 사용할 수 있습니다." to player
