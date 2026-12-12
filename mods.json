@@ -1,194 +1,236 @@
 [
     {
-        "FileName":  "another_furniture-forge-1.20.1-3.0.4.jar",
-        "Size":  2463633,
-        "Hash":  "bffc5f4d6ae0a906222990c9d0fa8a632b2aa8ed",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/another_furniture-forge-1.20.1-3.0.4.jar"
+        "FileName": "another_furniture-forge-1.20.1-3.0.4.jar",
+        "Size": 2463633,
+        "Hash": "bffc5f4d6ae0a906222990c9d0fa8a632b2aa8ed",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/another_furniture-forge-1.20.1-3.0.4.jar"
     },
     {
-        "FileName":  "architectury-9.2.14-forge.jar",
-        "Size":  580602,
-        "Hash":  "a52918a500ff421180a1cbd1a0cabee712134ec4",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/architectury-9.2.14-forge.jar"
+        "FileName": "architectury-9.2.14-forge.jar",
+        "Size": 580602,
+        "Hash": "a52918a500ff421180a1cbd1a0cabee712134ec4",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/architectury-9.2.14-forge.jar"
     },
     {
-        "FileName":  "beautify-2.0.2.jar",
-        "Size":  838292,
-        "Hash":  "497ab2ebccbf89f15845428cf0e26ca5d9c4ce76",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/beautify-2.0.2.jar"
+        "FileName": "beautify-2.0.2.jar",
+        "Size": 838292,
+        "Hash": "497ab2ebccbf89f15845428cf0e26ca5d9c4ce76",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/beautify-2.0.2.jar"
     },
     {
-        "FileName":  "Cobblemon-forge-1.5.2+1.20.1.jar",
-        "Size":  104105045,
-        "Hash":  "02601f79f0c442b75463538da7a3c7f260fda42e",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/Cobblemon-forge-1.5.2+1.20.1.jar"
+        "FileName": "cobbledex-1.20.1-forge-1.1.0.jar",
+        "Size": 478973,
+        "Hash": "69c1fd0b12b142690f8d7aae54845be6240179e9",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/cobbledex-1.20.1-forge-1.1.0.jar"
     },
     {
-        "FileName":  "cobblemonrider-1.2.4.jar",
-        "Size":  49358,
-        "Hash":  "b06b6b1ea7549c043bf5c1b2834ec12081862843",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/cobblemonrider-1.2.4.jar"
+        "FileName": "cobblemon-counter-1.5-forge-1.2.0.jar",
+        "Size": 95266,
+        "Hash": "6ceff984f48049b383207b9aab6d9445897fa489",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/cobblemon-counter-1.5-forge-1.2.0.jar"
     },
     {
-        "FileName":  "embeddium-0.3.31+mc1.20.1.jar",
-        "Size":  1320675,
-        "Hash":  "bb2fa8f3e493af16af9160d049f96c614a1faf2f",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/embeddium-0.3.31+mc1.20.1.jar"
+        "FileName": "Cobblemon-forge-1.5.2+1.20.1.jar",
+        "Size": 104105045,
+        "Hash": "02601f79f0c442b75463538da7a3c7f260fda42e",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/Cobblemon-forge-1.5.2+1.20.1.jar"
     },
     {
-        "FileName":  "entityculling-forge-1.10.5-mc1.20.1.jar",
-        "Size":  1590221,
-        "Hash":  "b818f6d792b79f4ec116c89704e70292bd6f72b5",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/entityculling-forge-1.10.5-mc1.20.1.jar"
+        "FileName": "cobblemon-legendary-structures-2.0.jar",
+        "Size": 327261,
+        "Hash": "625d4911ff49775fe4ab7f8200ec2b544b619330",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/cobblemon-legendary-structures-2.0.jar"
     },
     {
-        "FileName":  "FarmersDelight-1.20.1-1.3.2.jar",
-        "Size":  3313327,
-        "Hash":  "397763ae36dc2e0f526e0338c875850437580157",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/FarmersDelight-1.20.1-1.3.2.jar"
+        "FileName": "cobblemonrider-1.2.4.jar",
+        "Size": 49358,
+        "Hash": "b06b6b1ea7549c043bf5c1b2834ec12081862843",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/cobblemonrider-1.2.4.jar"
     },
     {
-        "FileName":  "ferritecore-6.0.1-forge.jar",
-        "Size":  123034,
-        "Hash":  "417fb6ce8f52abf40bd9d0390371790f9576f8ba",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/ferritecore-6.0.1-forge.jar"
+        "FileName": "Cobbreeding-forge-1.7.4.jar",
+        "Size": 92784,
+        "Hash": "af601dd1c556e12e7e88bcb23b629c2891251dd6",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/Cobbreeding-forge-1.7.4.jar"
     },
     {
-        "FileName":  "fightorflight-forge-0.6.2.jar",
-        "Size":  1182683,
-        "Hash":  "063daa6f5d17a4b10cba91a3664fe42ee0715fc3",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/fightorflight-forge-0.6.2.jar"
+        "FileName": "embeddium-0.3.31+mc1.20.1.jar",
+        "Size": 1320675,
+        "Hash": "bb2fa8f3e493af16af9160d049f96c614a1faf2f",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/embeddium-0.3.31+mc1.20.1.jar"
     },
     {
-        "FileName":  "GooeyLibs-Forge-3.0.0+1.20.1.jar",
-        "Size":  108846,
-        "Hash":  "efd8845e3ae41071291370350acbe38dbcad41eb",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/GooeyLibs-Forge-3.0.0+1.20.1.jar"
+        "FileName": "entityculling-forge-1.10.5-mc1.20.1.jar",
+        "Size": 1590221,
+        "Hash": "b818f6d792b79f4ec116c89704e70292bd6f72b5",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/entityculling-forge-1.10.5-mc1.20.1.jar"
     },
     {
-        "FileName":  "Gts-2.3.1-forge.jar",
-        "Size":  179250,
-        "Hash":  "86341aa4e88a7b69666d12254a6d3f90eb27db75",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/Gts-2.3.1-forge.jar"
+        "FileName": "FarmersDelight-1.20.1-1.3.2.jar",
+        "Size": 3313327,
+        "Hash": "397763ae36dc2e0f526e0338c875850437580157",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/FarmersDelight-1.20.1-1.3.2.jar"
     },
     {
-        "FileName":  "handcrafted-forge-1.20.1-3.0.6.jar",
-        "Size":  7111059,
-        "Hash":  "f1b9a009529134c736c59d6d192d53a4a25e5e5f",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/handcrafted-forge-1.20.1-3.0.6.jar"
+        "FileName": "ferritecore-6.0.1-forge.jar",
+        "Size": 123034,
+        "Hash": "417fb6ce8f52abf40bd9d0390371790f9576f8ba",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/ferritecore-6.0.1-forge.jar"
     },
     {
-        "FileName":  "Hunt-1.1.0-forge.jar",
-        "Size":  69137,
-        "Hash":  "c360a796f9b12eb4e578bc0aff89587754bd5242",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/Hunt-1.1.0-forge.jar"
+        "FileName": "fightorflight-forge-0.6.2.jar",
+        "Size": 1182683,
+        "Hash": "063daa6f5d17a4b10cba91a3664fe42ee0715fc3",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/fightorflight-forge-0.6.2.jar"
     },
     {
-        "FileName":  "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
-        "Size":  532063,
-        "Hash":  "9eacd407b7dea636d375dc47335d92f616484ea2",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar"
+        "FileName": "GooeyLibs-Forge-3.0.0+1.20.1.jar",
+        "Size": 108846,
+        "Hash": "efd8845e3ae41071291370350acbe38dbcad41eb",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/GooeyLibs-Forge-3.0.0+1.20.1.jar"
     },
     {
-        "FileName":  "jei-1.20.1-forge-15.20.0.134.jar",
-        "Size":  1412399,
-        "Hash":  "1150671952108303b4b02d2b09f42877fe14b138",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/jei-1.20.1-forge-15.20.0.134.jar"
+        "FileName": "Gts-2.3.1-forge.jar",
+        "Size": 179250,
+        "Hash": "86341aa4e88a7b69666d12254a6d3f90eb27db75",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/Gts-2.3.1-forge.jar"
     },
     {
-        "FileName":  "kotlinforforge-4.12.0-all.jar",
-        "Size":  7442998,
-        "Hash":  "962fdb760409d6d71cbf079235f1ca94e3863a22",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/kotlinforforge-4.12.0-all.jar"
+        "FileName": "handcrafted-forge-1.20.1-3.0.6.jar",
+        "Size": 7111059,
+        "Hash": "f1b9a009529134c736c59d6d192d53a4a25e5e5f",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/handcrafted-forge-1.20.1-3.0.6.jar"
     },
     {
-        "FileName":  "letsdo-API-forge-1.2.15-forge.jar",
-        "Size":  1440591,
-        "Hash":  "a261043a45097d861a13a63ebdbb0ca350e06a63",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/letsdo-API-forge-1.2.15-forge.jar"
+        "FileName": "Hunt-1.1.0-forge.jar",
+        "Size": 69137,
+        "Hash": "c360a796f9b12eb4e578bc0aff89587754bd5242",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/Hunt-1.1.0-forge.jar"
     },
     {
-        "FileName":  "letsdo-bakery-forge-1.1.15.jar",
-        "Size":  1539376,
-        "Hash":  "c5cd44088089fca03f3291b851dcb0d00018fecb",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/letsdo-bakery-forge-1.1.15.jar"
+        "FileName": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+        "Size": 532063,
+        "Hash": "9eacd407b7dea636d375dc47335d92f616484ea2",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar"
     },
     {
-        "FileName":  "letsdo-brewery-forge-1.1.9.jar",
-        "Size":  2228646,
-        "Hash":  "50e5181e734dcfc599aa0eaac376ff4e312f63c2",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/letsdo-brewery-forge-1.1.9.jar"
+        "FileName": "jei-1.20.1-forge-15.20.0.134.jar",
+        "Size": 1412399,
+        "Hash": "1150671952108303b4b02d2b09f42877fe14b138",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/jei-1.20.1-forge-15.20.0.134.jar"
     },
     {
-        "FileName":  "letsdo-herbalbrews-forge-1.0.12.jar",
-        "Size":  735868,
-        "Hash":  "3de7feb383868a0db45351580d6ef5b05b776f16",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/letsdo-herbalbrews-forge-1.0.12.jar"
+        "FileName": "kotlinforforge-4.12.0-all.jar",
+        "Size": 7442998,
+        "Hash": "962fdb760409d6d71cbf079235f1ca94e3863a22",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/kotlinforforge-4.12.0-all.jar"
     },
     {
-        "FileName":  "letsdo-vinery-forge-1.4.41.jar",
-        "Size":  2041283,
-        "Hash":  "68ed3fa9524bef601064f49f60a30423db2f8fdc",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/letsdo-vinery-forge-1.4.41.jar"
+        "FileName": "letsdo-API-forge-1.2.15-forge.jar",
+        "Size": 1440591,
+        "Hash": "a261043a45097d861a13a63ebdbb0ca350e06a63",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/letsdo-API-forge-1.2.15-forge.jar"
     },
     {
-        "FileName":  "MegamonsForge-1.2.1.jar",
-        "Size":  2720339,
-        "Hash":  "c64d74c7889fa7b30944a599a3e1c1fce1dc9a1a",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/MegamonsForge-1.2.1.jar"
+        "FileName": "letsdo-bakery-forge-1.1.15.jar",
+        "Size": 1539376,
+        "Hash": "c5cd44088089fca03f3291b851dcb0d00018fecb",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/letsdo-bakery-forge-1.1.15.jar"
     },
     {
-        "FileName":  "modernfix-forge-5.27.58+mc1.20.1.jar",
-        "Size":  990660,
-        "Hash":  "dd78e4110f40fa2c072cc6c1b3d8a06af906cf00",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/modernfix-forge-5.27.58+mc1.20.1.jar"
+        "FileName": "letsdo-brewery-forge-1.1.9.jar",
+        "Size": 2228646,
+        "Hash": "50e5181e734dcfc599aa0eaac376ff4e312f63c2",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/letsdo-brewery-forge-1.1.9.jar"
     },
     {
-        "FileName":  "moonlight-1.20-2.8.6-forge.jar",
-        "Size":  934017,
-        "Hash":  "6dcd0610212c8ea644074f24a15e31e5b02bef17",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/moonlight-1.20-2.8.6-forge.jar"
+        "FileName": "letsdo-herbalbrews-forge-1.0.12.jar",
+        "Size": 735868,
+        "Hash": "3de7feb383868a0db45351580d6ef5b05b776f16",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/letsdo-herbalbrews-forge-1.0.12.jar"
     },
     {
-        "FileName":  "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
-        "Size":  76237,
-        "Hash":  "d751153e722a4e014691c83f39f5b07c6ec5333c",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar"
+        "FileName": "letsdo-vinery-forge-1.4.41.jar",
+        "Size": 2041283,
+        "Hash": "68ed3fa9524bef601064f49f60a30423db2f8fdc",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/letsdo-vinery-forge-1.4.41.jar"
     },
     {
-        "FileName":  "oculus-mc1.20.1-1.8.0.jar",
-        "Size":  2851119,
-        "Hash":  "984f774e71790deaec674c7587bd24e0711871b2",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/oculus-mc1.20.1-1.8.0.jar"
+        "FileName": "MegamonsForge-1.2.1.jar",
+        "Size": 2720339,
+        "Hash": "c64d74c7889fa7b30944a599a3e1c1fce1dc9a1a",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/MegamonsForge-1.2.1.jar"
     },
     {
-        "FileName":  "resourcefullib-forge-1.20.1-2.1.29.jar",
-        "Size":  432753,
-        "Hash":  "6fc590a7c56a720fec57e290cbb0a106efbb3ffa",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/resourcefullib-forge-1.20.1-2.1.29.jar"
+        "FileName": "modernfix-forge-5.27.58+mc1.20.1.jar",
+        "Size": 990660,
+        "Hash": "dd78e4110f40fa2c072cc6c1b3d8a06af906cf00",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/modernfix-forge-5.27.58+mc1.20.1.jar"
     },
     {
-        "FileName":  "spark-1.10.53-forge.jar",
-        "Size":  3114590,
-        "Hash":  "231fb325368c0660954f47bfb03493f5246fa4d1",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/spark-1.10.53-forge.jar"
+        "FileName": "moonlight-1.20-2.8.6-forge.jar",
+        "Size": 934017,
+        "Hash": "6dcd0610212c8ea644074f24a15e31e5b02bef17",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/moonlight-1.20-2.8.6-forge.jar"
     },
     {
-        "FileName":  "supplementaries-1.20-2.5.15.jar",
-        "Size":  14494474,
-        "Hash":  "9575fb1fec7916bc081239b77ff07505194736f5",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/supplementaries-1.20-2.5.15.jar"
+        "FileName": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+        "Size": 76237,
+        "Hash": "d751153e722a4e014691c83f39f5b07c6ec5333c",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar"
     },
     {
-        "FileName":  "xaerominimap-forge-1.20.1-26.2.0.jar",
-        "Size":  2182785,
-        "Hash":  "f8368d4a9240c02ed7355cdead43e31ec0f3c1f4",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/xaerominimap-forge-1.20.1-26.2.0.jar"
+        "FileName": "MythsAndLegends-mc1.20.1-forge-2.0.0.jar",
+        "Size": 5979764,
+        "Hash": "7fde5bd1041e350f4596a8d9c4757430848b5d1e",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/MythsAndLegends-mc1.20.1-forge-2.0.0.jar"
     },
     {
-        "FileName":  "xaeroworldmap-forge-1.20.1-1.42.0.jar",
-        "Size":  1409051,
-        "Hash":  "e15c0ab067a92b64d8cb1952fa0d8e9e1342a2c4",
-        "DownloadUrl":  "https://kimsungmin03.github.io/mcsvclient/mods/xaeroworldmap-forge-1.20.1-1.42.0.jar"
+        "FileName": "oculus-mc1.20.1-1.8.0.jar",
+        "Size": 2851119,
+        "Hash": "984f774e71790deaec674c7587bd24e0711871b2",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/oculus-mc1.20.1-1.8.0.jar"
+    },
+    {
+        "FileName": "rctmod-forge-1.20.1-0.12.1-beta.jar",
+        "Size": 2389627,
+        "Hash": "6254cae31f23d7d9800436f15e0d796083b0a971",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/rctmod-forge-1.20.1-0.12.1-beta.jar"
+    },
+    {
+        "FileName": "resourcefullib-forge-1.20.1-2.1.29.jar",
+        "Size": 432753,
+        "Hash": "6fc590a7c56a720fec57e290cbb0a106efbb3ffa",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/resourcefullib-forge-1.20.1-2.1.29.jar"
+    },
+    {
+        "FileName": "SimpleTMsForge-1.1.2.jar",
+        "Size": 1598405,
+        "Hash": "5bd648b08196658bcd515cb5d6f4e6f4248f81f2",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/SimpleTMsForge-1.1.2.jar"
+    },
+    {
+        "FileName": "spark-1.10.53-forge.jar",
+        "Size": 3114590,
+        "Hash": "231fb325368c0660954f47bfb03493f5246fa4d1",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/spark-1.10.53-forge.jar"
+    },
+    {
+        "FileName": "supplementaries-1.20-2.5.15.jar",
+        "Size": 14494474,
+        "Hash": "9575fb1fec7916bc081239b77ff07505194736f5",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/supplementaries-1.20-2.5.15.jar"
+    },
+    {
+        "FileName": "xaerominimap-forge-1.20.1-26.2.0.jar",
+        "Size": 2182785,
+        "Hash": "f8368d4a9240c02ed7355cdead43e31ec0f3c1f4",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/xaerominimap-forge-1.20.1-26.2.0.jar"
+    },
+    {
+        "FileName": "xaeroworldmap-forge-1.20.1-1.42.0.jar",
+        "Size": 1409051,
+        "Hash": "e15c0ab067a92b64d8cb1952fa0d8e9e1342a2c4",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/xaeroworldmap-forge-1.20.1-1.42.0.jar"
     }
 ]
