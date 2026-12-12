@@ -1,5 +1,4 @@
 @echo off
-chcp 65001 >nul
 title MCSV New Server (Arclight 1.20.1)
 
 set "JAVA17=C:\Program Files\Eclipse Adoptium\jdk-17.0.11.9-hotspot\bin\java.exe"
