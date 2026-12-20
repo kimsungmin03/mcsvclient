@@ -120,6 +120,12 @@
         "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/create_central_kitchen-1.20.1-for-create-6.0.6-1.4.3b.jar"
     },
     {
+        "FileName": "curios-forge-5.14.1+1.20.1.jar",
+        "Size": 398066,
+        "Hash": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/curios-forge-5.14.1+1.20.1.jar"
+    },
+    {
         "FileName": "eclipses_cobblebadges-1.2.1.jar",
         "Size": 286117,
         "Hash": "d70912dd6e1c5563d200aa2d9ba0f8eb7a35a514",
@@ -352,6 +358,18 @@
         "Size": 1598405,
         "Hash": "5bd648b08196658bcd515cb5d6f4e6f4248f81f2",
         "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/SimpleTMsForge-1.1.2.jar"
+    },
+    {
+        "FileName": "sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
+        "Size": 1350084,
+        "Hash": "2cb4af9d24eea23fbf4844ecac915a5633b020ac",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/sophisticatedbackpacks-1.20.1-3.26.27.2293.jar"
+    },
+    {
+        "FileName": "sophisticatedcore-1.20.1-1.5.49.2538.jar",
+        "Size": 1817732,
+        "Hash": "5eb574c2ef223d1906e8cbff78b6eba6f40ec27a",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/sophisticatedcore-1.20.1-1.5.49.2538.jar"
     },
     {
         "FileName": "spark-1.10.53-forge.jar",
