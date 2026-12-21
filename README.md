@@ -54,3 +54,25 @@
 - `launcher/`: C# WPF (`CmlLib.Core`) 기반 전용 런처 소스 코드
 - `bot/`: 디스코드 학과·닉네임 인증 봇 (`bot/.env.example`을 복사해 `.env` 작성 후 실행)
 - `server/`: 서버 실행 스크립트(`start.bat`) 및 아이콘 리소스
+
+---
+
+## 업데이트 기록 (Changelog)
+
+- **2026-12-21**
+  - 공식 포켓몬 통합팩 **962/1025종 (전설 85/91종)**으로 확장 및 Cobblemon 1.5.2 스폰 호환성 수정
+  - **EMI** 호환 애드온(`Let's Do`, `Loot`, `Ores`, `Effect`, `fzzy_config`) 및 Create 6.0.6 농사/요리 애드온 추가
+  - 서버 부팅 최적화 및 Skript 6종 대체용 경량 플러그인(`McsvCore`) 적용
+- **2026-12-20**
+  - `AllTheMons + Legends` 통합팩 및 클라이언트 편의/코블몬 애드온 추가
+  - `Polymorph` JEI 호환 버전(`0.49.10`) 수정
+  - **Sophisticated Backpacks** (+ Core, Curios) 추가
+- **2026-12-15**
+  - **Create 6.0.6** + `Central Kitchen` 추가
+  - **Farmer's Delight** 애드온 및 **Let's Do** 시리즈(`Farm & Charm` 등) 추가 (`Supplementaries`/`Moonlight` 제거)
+- **2026-12-13**
+  - Cobblemon 1.5.2 애드온 추가 (`Cobbreeding`, `SimpleTMs`, `RCT` + `CobblemonTrainers`, `MythsAndLegends`, `LegendsUntold`, `Counter`, `Cobbledex`)
+- **2026-12-11 ~ 12-12**
+  - 전용 런처(`McsvLauncher.exe` Releases 배포), 디스코드 인증 봇, 서버 스크립트 구축
+  - 바닐라 1.20.1 / Java / Forge 자동 설치 및 모드팩(`mods.json`) 자동 동기화 구현
+  - 커스텀 앱/서버 아이콘 적용 및 보이스챗 모드 제거
