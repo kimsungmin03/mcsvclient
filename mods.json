@@ -120,10 +120,28 @@
         "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/create_central_kitchen-1.20.1-for-create-6.0.6-1.4.3b.jar"
     },
     {
+        "FileName": "createaddition-1.20.1-1.3.3.jar",
+        "Size": 1577313,
+        "Hash": "c7d464c451fdc2979bc29a67d7eec2a30858af12",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/createaddition-1.20.1-1.3.3.jar"
+    },
+    {
+        "FileName": "createfood-forge-1.20.1-2.6.0.jar",
+        "Size": 8937373,
+        "Hash": "679a4329e4f47df36901b128de3c131c8ca39d0a",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/createfood-forge-1.20.1-2.6.0.jar"
+    },
+    {
         "FileName": "curios-forge-5.14.1+1.20.1.jar",
         "Size": 398066,
         "Hash": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480",
         "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/curios-forge-5.14.1+1.20.1.jar"
+    },
+    {
+        "FileName": "delightfulcreators-1.1.9.jar",
+        "Size": 414596,
+        "Hash": "1165d2948968f017fc7ae0a1664638d15afeb2dd",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/delightfulcreators-1.1.9.jar"
     },
     {
         "FileName": "eclipses_cobblebadges-1.2.1.jar",
@@ -142,6 +160,30 @@
         "Size": 1121750,
         "Hash": "ea320200878e4a49196760234a22da763671520a",
         "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/emi-1.1.24+1.20.1+forge.jar"
+    },
+    {
+        "FileName": "emi-letsdo-compat-1.8.2.jar",
+        "Size": 142187,
+        "Hash": "1c096717261c1cc943c6e525aef62f173b23aff8",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/emi-letsdo-compat-1.8.2.jar"
+    },
+    {
+        "FileName": "emi_loot-0.7.10+1.20.1+forge.jar",
+        "Size": 442231,
+        "Hash": "caebafcb3e29584dd359c02506f007cd9e28bd03",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/emi_loot-0.7.10+1.20.1+forge.jar"
+    },
+    {
+        "FileName": "emi_ores-1.3+1.20.1+forge.jar",
+        "Size": 119983,
+        "Hash": "28ba16619a1fbcbf46f9ed327e8dc7ae339439ac",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/emi_ores-1.3+1.20.1+forge.jar"
+    },
+    {
+        "FileName": "emiffect-forge-1.1.2+mc1.20.1.jar",
+        "Size": 19646,
+        "Hash": "cb87cd6b12e3a9cc5bbb979406d310fe50cd92a6",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/emiffect-forge-1.1.2+mc1.20.1.jar"
     },
     {
         "FileName": "entityculling-forge-1.10.5-mc1.20.1.jar",
@@ -166,6 +208,12 @@
         "Size": 1182683,
         "Hash": "063daa6f5d17a4b10cba91a3664fe42ee0715fc3",
         "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/fightorflight-forge-0.6.2.jar"
+    },
+    {
+        "FileName": "garnished-2.1.7.c+1.20.1-neoforged.jar",
+        "Size": 3836945,
+        "Hash": "e3e1a01d7e8d3b927c8cc087c9d1b86025613df9",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/garnished-2.1.7.c+1.20.1-neoforged.jar"
     },
     {
         "FileName": "GooeyLibs-Forge-3.0.0+1.20.1.jar",
@@ -358,6 +406,12 @@
         "Size": 1598405,
         "Hash": "5bd648b08196658bcd515cb5d6f4e6f4248f81f2",
         "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/SimpleTMsForge-1.1.2.jar"
+    },
+    {
+        "FileName": "sliceanddice-forge-3.5.2.jar",
+        "Size": 587624,
+        "Hash": "bdd6d2be506b584f115996159fe48cc0a7894d6f",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/sliceanddice-forge-3.5.2.jar"
     },
     {
         "FileName": "sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
