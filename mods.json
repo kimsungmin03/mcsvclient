@@ -210,6 +210,12 @@
         "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/fightorflight-forge-0.6.2.jar"
     },
     {
+        "FileName": "fzzy_config-0.7.7+1.20.1+forge.jar",
+        "Size": 2397175,
+        "Hash": "1a4f550dea4fb6316a96591dc46a463ee1f6602b",
+        "DownloadUrl": "https://kimsungmin03.github.io/mcsvclient/mods/fzzy_config-0.7.7+1.20.1+forge.jar"
+    },
+    {
         "FileName": "garnished-2.1.7.c+1.20.1-neoforged.jar",
         "Size": 3836945,
         "Hash": "e3e1a01d7e8d3b927c8cc087c9d1b86025613df9",
